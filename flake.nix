@@ -25,11 +25,11 @@
     }:
     let
       # Metadata: version and dependencies
-      version = "26.11.0";
+      version = "26.12.0";
       iosevka = {
-        version = "34.9.2";
-        hash = "sha256-/wT9TH212ytHM8nntUc9Hh+jMPtaA0WbFdavlFvH/s0=";
-        npmDepsHash = "sha256-s5LRnu0uf3A5regz69utkA0rn8ntA0TM594r/1ZCuwo=";
+        version = "34.10.0";
+        hash = "sha256-RSx8epPIDpq0BTCjdrlSo8XxOq3stPNMKvyHbGZHWCc=";
+        npmDepsHash = "sha256-G/KsfkVaqe2EXDhIZPbyqHxV596DWZS7pOaBeA5C8EA=";
       };
 
       # Build plans
